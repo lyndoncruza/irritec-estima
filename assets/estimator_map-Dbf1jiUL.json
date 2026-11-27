@@ -2,8 +2,8 @@
  "meta": {
   "built_from": "IRRITEC_AGRICULTURE_PRICE_LIST_2025_OPEN.pdf",
   "price_list_version": "January 2025",
-  "generated_at": "2026-11-27T10:31:02.135Z",
-  "role_count": 454,
+  "generated_at": "2026-11-27T13:49:55.396Z",
+  "role_count": 496,
   "notes": [
    "Butterfly valves (p.218, V20) are \"on request\" in the 2025 list, so no butterfly role is mapped.",
    "Pumps are not Irritec products: priced manually by kW in pricing settings.",
@@ -1959,14 +1959,20 @@
    "reel_length_m": 400
   },
   "lateral.pe.16mm": {
-   "ref": "FTB01604F",
-   "label": "PE lateral pipe – Irritec BD Ø16 mm PN4",
+   "ref": "FTR01604N",
+   "label": "PE lateral pipe – Ecopipe™ Ø16 mm PNundefined",
    "unit": "m",
    "group": "laterals"
   },
   "lateral.pe.20mm": {
-   "ref": "FTB02004F",
-   "label": "PE lateral pipe – Irritec BD Ø20 mm PN4",
+   "ref": "FTR02004L",
+   "label": "PE lateral pipe – Ecopipe™ Ø20 mm PNundefined",
+   "unit": "m",
+   "group": "laterals"
+  },
+  "lateral.pe.32mm": {
+   "ref": "FTR03204H",
+   "label": "PE lateral pipe – Ecopipe™ Ø32 mm PNundefined",
    "unit": "m",
    "group": "laterals"
   },
@@ -2203,80 +2209,80 @@
    "radius_m": 17.8
   },
   "pipe.ldpe.pn4.16mm": {
-   "ref": "FTB01604F",
-   "label": "LDPE pipe – Irritec BD Ø16 mm PN4",
+   "ref": "FTR01604F",
+   "label": "LDPE pipe – Ecopipe™ Ø16 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 16,
    "pn_bar": 4,
-   "thickness_mm": 1.4
+   "thickness_mm": 1.2
   },
   "pipe.ldpe.pn4.20mm": {
-   "ref": "FTB02004F",
-   "label": "LDPE pipe – Irritec BD Ø20 mm PN4",
+   "ref": "FTR02004F",
+   "label": "LDPE pipe – Ecopipe™ Ø20 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 20,
    "pn_bar": 4,
-   "thickness_mm": 1.6
+   "thickness_mm": 1.4
   },
   "pipe.ldpe.pn4.25mm": {
-   "ref": "FTB02504F",
-   "label": "LDPE pipe – Irritec BD Ø25 mm PN4",
+   "ref": "FTR02504F",
+   "label": "LDPE pipe – Ecopipe™ Ø25 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 25,
    "pn_bar": 4,
-   "thickness_mm": 1.7
+   "thickness_mm": 1.5
   },
   "pipe.ldpe.pn4.32mm": {
-   "ref": "FTB03204F",
-   "label": "LDPE pipe – Irritec BD Ø32 mm PN4",
+   "ref": "FTR03204F",
+   "label": "LDPE pipe – Ecopipe™ Ø32 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 32,
    "pn_bar": 4,
-   "thickness_mm": 1.9
+   "thickness_mm": 1.7
   },
   "pipe.ldpe.pn4.40mm": {
-   "ref": "FTB04004F",
-   "label": "LDPE pipe – Irritec BD Ø40 mm PN4",
+   "ref": "FTR04004F",
+   "label": "LDPE pipe – Ecopipe™ Ø40 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 40,
    "pn_bar": 4,
-   "thickness_mm": 2.4
+   "thickness_mm": 2.3
   },
   "pipe.ldpe.pn4.50mm": {
-   "ref": "FTB05004F",
-   "label": "LDPE pipe – Irritec BD Ø50 mm PN4",
+   "ref": "FTR05004F",
+   "label": "LDPE pipe – Ecopipe™ Ø50 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 50,
    "pn_bar": 4,
-   "thickness_mm": 3
+   "thickness_mm": 2.9
   },
   "pipe.ldpe.pn4.63mm": {
-   "ref": "FTB06304F",
-   "label": "LDPE pipe – Irritec BD Ø63 mm PN4",
+   "ref": "FTR06304F",
+   "label": "LDPE pipe – Ecopipe™ Ø63 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 63,
    "pn_bar": 4,
-   "thickness_mm": 3.7
+   "thickness_mm": 3.5
   },
   "pipe.ldpe.pn4.75mm": {
-   "ref": "FTB07504F",
-   "label": "LDPE pipe – Irritec BD Ø75 mm PN4",
+   "ref": "FTR07504F",
+   "label": "LDPE pipe – Ecopipe™ Ø75 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 75,
    "pn_bar": 4,
-   "thickness_mm": 4.5
+   "thickness_mm": 4.3
   },
   "pipe.ldpe.pn4.90mm": {
-   "ref": "FTB09004E",
-   "label": "LDPE pipe – Irritec BD Ø90 mm PN4",
+   "ref": "FTR09004F",
+   "label": "LDPE pipe – Ecopipe™ Ø90 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 90,
@@ -2284,8 +2290,8 @@
    "thickness_mm": 5.8
   },
   "pipe.ldpe.pn4.110mm": {
-   "ref": "FTB11004E",
-   "label": "LDPE pipe – Irritec BD Ø110 mm PN4",
+   "ref": "FTR11004E",
+   "label": "LDPE pipe – Ecopipe™ Ø110 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 110,
@@ -2293,94 +2299,94 @@
    "thickness_mm": 7.2
   },
   "pipe.ldpe.pn6.16mm": {
-   "ref": "FTB01606F",
-   "label": "LDPE pipe – THIS PRODUCT CONTAINS AT LEAST 30% PREMIUM QUALITY RECYCLED MATERIAL Ø16 mm PN6",
+   "ref": "FTR01606F",
+   "label": "LDPE pipe – Ecopipe™ Ø16 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 16,
    "pn_bar": 6,
-   "thickness_mm": 1.6
+   "thickness_mm": 1.4
   },
   "pipe.ldpe.pn6.20mm": {
-   "ref": "FTB02006F",
-   "label": "LDPE pipe – THIS PRODUCT CONTAINS AT LEAST 30% PREMIUM QUALITY RECYCLED MATERIAL Ø20 mm PN6",
+   "ref": "FTR02006F",
+   "label": "LDPE pipe – Ecopipe™ Ø20 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 20,
    "pn_bar": 6,
-   "thickness_mm": 1.7
+   "thickness_mm": 1.5
   },
   "pipe.ldpe.pn6.25mm": {
-   "ref": "FTB02506F",
-   "label": "LDPE pipe – THIS PRODUCT CONTAINS AT LEAST 30% PREMIUM QUALITY RECYCLED MATERIAL Ø25 mm PN6",
+   "ref": "FTR02506F",
+   "label": "LDPE pipe – Ecopipe™ Ø25 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 25,
    "pn_bar": 6,
-   "thickness_mm": 2.2
+   "thickness_mm": 2
   },
   "pipe.ldpe.pn6.32mm": {
-   "ref": "FTB03206F",
-   "label": "LDPE pipe – THIS PRODUCT CONTAINS AT LEAST 30% PREMIUM QUALITY RECYCLED MATERIAL Ø32 mm PN6",
+   "ref": "FTR03206F",
+   "label": "LDPE pipe – Ecopipe™ Ø32 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 32,
    "pn_bar": 6,
-   "thickness_mm": 2.8
+   "thickness_mm": 2.6
   },
   "pipe.ldpe.pn6.40mm": {
-   "ref": "FTB04006F",
-   "label": "LDPE pipe – THIS PRODUCT CONTAINS AT LEAST 30% PREMIUM QUALITY RECYCLED MATERIAL Ø40 mm PN6",
+   "ref": "FTR04006F",
+   "label": "LDPE pipe – Ecopipe™ Ø40 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 40,
    "pn_bar": 6,
-   "thickness_mm": 3.5
+   "thickness_mm": 3.2
   },
   "pipe.ldpe.pn6.50mm": {
-   "ref": "FTB05006F",
-   "label": "LDPE pipe – THIS PRODUCT CONTAINS AT LEAST 30% PREMIUM QUALITY RECYCLED MATERIAL Ø50 mm PN6",
+   "ref": "FTR05006F",
+   "label": "LDPE pipe – Ecopipe™ Ø50 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 50,
    "pn_bar": 6,
-   "thickness_mm": 4.3
+   "thickness_mm": 4.1
   },
   "pipe.ldpe.pn6.63mm": {
-   "ref": "FTB06306F",
-   "label": "LDPE pipe – THIS PRODUCT CONTAINS AT LEAST 30% PREMIUM QUALITY RECYCLED MATERIAL Ø63 mm PN6",
+   "ref": "FTR06306F",
+   "label": "LDPE pipe – Ecopipe™ Ø63 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 63,
    "pn_bar": 6,
-   "thickness_mm": 5.4
+   "thickness_mm": 5.2
   },
   "pipe.ldpe.pn6.75mm": {
-   "ref": "FTB07506F",
-   "label": "LDPE pipe – THIS PRODUCT CONTAINS AT LEAST 30% PREMIUM QUALITY RECYCLED MATERIAL Ø75 mm PN6",
+   "ref": "FTR07506F",
+   "label": "LDPE pipe – Ecopipe™ Ø75 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 75,
    "pn_bar": 6,
-   "thickness_mm": 6.5
+   "thickness_mm": 6.2
   },
   "pipe.ldpe.pn6.90mm": {
-   "ref": "FTB09006E",
-   "label": "LDPE pipe – THIS PRODUCT CONTAINS AT LEAST 30% PREMIUM QUALITY RECYCLED MATERIAL Ø90 mm PN6",
+   "ref": "FTR09006E",
+   "label": "LDPE pipe – Ecopipe™ Ø90 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 90,
    "pn_bar": 6,
-   "thickness_mm": 7.8
+   "thickness_mm": 7.6
   },
   "pipe.ldpe.pn6.110mm": {
-   "ref": "FTB11006E",
-   "label": "LDPE pipe – THIS PRODUCT CONTAINS AT LEAST 30% PREMIUM QUALITY RECYCLED MATERIAL Ø110 mm PN6",
+   "ref": "FTR11006E",
+   "label": "LDPE pipe – Ecopipe™ Ø110 mm PNundefined",
    "unit": "m",
    "group": "pipes",
    "diameter_mm": 110,
    "pn_bar": 6,
-   "thickness_mm": 9.5
+   "thickness_mm": 9
   },
   "pipe.hdpe.pn10.20mm": {
    "ref": "FT602010F",
@@ -2544,11 +2550,197 @@
    "pn_bar": 16,
    "thickness_mm": 10
   },
+  "pipe.hdpe.pn10.125mm": {
+   "ref": "FTP12510W",
+   "label": "HDPE pipe – Genlene® HD 100 bars Ø125 mm PN10",
+   "unit": "m",
+   "group": "pipes",
+   "diameter_mm": 125,
+   "pn_bar": 10,
+   "thickness_mm": 7.4
+  },
+  "pipe.hdpe.pn10.140mm": {
+   "ref": "FTP14010W",
+   "label": "HDPE pipe – Genlene® HD 100 bars Ø140 mm PN10",
+   "unit": "m",
+   "group": "pipes",
+   "diameter_mm": 140,
+   "pn_bar": 10,
+   "thickness_mm": 8.3
+  },
+  "pipe.hdpe.pn10.160mm": {
+   "ref": "FTP16010W",
+   "label": "HDPE pipe – Genlene® HD 100 bars Ø160 mm PN10",
+   "unit": "m",
+   "group": "pipes",
+   "diameter_mm": 160,
+   "pn_bar": 10,
+   "thickness_mm": 9.5
+  },
+  "pipe.hdpe.pn10.180mm": {
+   "ref": "FTP18010W",
+   "label": "HDPE pipe – Genlene® HD 100 bars Ø180 mm PN10",
+   "unit": "m",
+   "group": "pipes",
+   "diameter_mm": 180,
+   "pn_bar": 10,
+   "thickness_mm": 10.7
+  },
+  "pipe.hdpe.pn10.200mm": {
+   "ref": "FTP20010W",
+   "label": "HDPE pipe – Genlene® HD 100 bars Ø200 mm PN10",
+   "unit": "m",
+   "group": "pipes",
+   "diameter_mm": 200,
+   "pn_bar": 10,
+   "thickness_mm": 11.9
+  },
+  "pipe.hdpe.pn10.225mm": {
+   "ref": "FTP22510W",
+   "label": "HDPE pipe – Genlene® HD 100 bars Ø225 mm PN10",
+   "unit": "m",
+   "group": "pipes",
+   "diameter_mm": 225,
+   "pn_bar": 10,
+   "thickness_mm": 13.4
+  },
+  "pipe.hdpe.pn10.250mm": {
+   "ref": "FTP25010W",
+   "label": "HDPE pipe – Genlene® HD 100 bars Ø250 mm PN10",
+   "unit": "m",
+   "group": "pipes",
+   "diameter_mm": 250,
+   "pn_bar": 10,
+   "thickness_mm": 14.8
+  },
+  "pipe.hdpe.pn10.280mm": {
+   "ref": "FTP28010W",
+   "label": "HDPE pipe – Genlene® HD 100 bars Ø280 mm PN10",
+   "unit": "m",
+   "group": "pipes",
+   "diameter_mm": 280,
+   "pn_bar": 10,
+   "thickness_mm": 16.6
+  },
+  "pipe.hdpe.pn10.315mm": {
+   "ref": "FTP31510W",
+   "label": "HDPE pipe – Genlene® HD 100 bars Ø315 mm PN10",
+   "unit": "m",
+   "group": "pipes",
+   "diameter_mm": 315,
+   "pn_bar": 10,
+   "thickness_mm": 18.7
+  },
+  "pipe.hdpe.pn16.125mm": {
+   "ref": "FTP12516W",
+   "label": "HDPE pipe – ≤ Ø 63 mm available in 6 mt bars Ø125 mm PN16",
+   "unit": "m",
+   "group": "pipes",
+   "diameter_mm": 125,
+   "pn_bar": 16,
+   "thickness_mm": 11.4
+  },
+  "pipe.hdpe.pn16.140mm": {
+   "ref": "FTP14016W",
+   "label": "HDPE pipe – ≤ Ø 63 mm available in 6 mt bars Ø140 mm PN16",
+   "unit": "m",
+   "group": "pipes",
+   "diameter_mm": 140,
+   "pn_bar": 16,
+   "thickness_mm": 12.7
+  },
+  "pipe.hdpe.pn16.160mm": {
+   "ref": "FTP16016W",
+   "label": "HDPE pipe – ≤ Ø 63 mm available in 6 mt bars Ø160 mm PN16",
+   "unit": "m",
+   "group": "pipes",
+   "diameter_mm": 160,
+   "pn_bar": 16,
+   "thickness_mm": 14.6
+  },
+  "pipe.hdpe.pn16.180mm": {
+   "ref": "FTP18016W",
+   "label": "HDPE pipe – ≤ Ø 63 mm available in 6 mt bars Ø180 mm PN16",
+   "unit": "m",
+   "group": "pipes",
+   "diameter_mm": 180,
+   "pn_bar": 16,
+   "thickness_mm": 16.4
+  },
+  "pipe.hdpe.pn16.200mm": {
+   "ref": "FTP20016W",
+   "label": "HDPE pipe – ≤ Ø 63 mm available in 6 mt bars Ø200 mm PN16",
+   "unit": "m",
+   "group": "pipes",
+   "diameter_mm": 200,
+   "pn_bar": 16,
+   "thickness_mm": 18.2
+  },
+  "pipe.hdpe.pn16.225mm": {
+   "ref": "FTP22516W",
+   "label": "HDPE pipe – ≤ Ø 63 mm available in 6 mt bars Ø225 mm PN16",
+   "unit": "m",
+   "group": "pipes",
+   "diameter_mm": 225,
+   "pn_bar": 16,
+   "thickness_mm": 20.5
+  },
+  "pipe.hdpe.pn16.250mm": {
+   "ref": "FTP25016W",
+   "label": "HDPE pipe – ≤ Ø 63 mm available in 6 mt bars Ø250 mm PN16",
+   "unit": "m",
+   "group": "pipes",
+   "diameter_mm": 250,
+   "pn_bar": 16,
+   "thickness_mm": 22.7
+  },
+  "pipe.hdpe.pn16.280mm": {
+   "ref": "FTP28016W",
+   "label": "HDPE pipe – ≤ Ø 63 mm available in 6 mt bars Ø280 mm PN16",
+   "unit": "m",
+   "group": "pipes",
+   "diameter_mm": 280,
+   "pn_bar": 16,
+   "thickness_mm": 25.4
+  },
+  "pipe.hdpe.pn16.315mm": {
+   "ref": "FTP31516W",
+   "label": "HDPE pipe – ≤ Ø 63 mm available in 6 mt bars Ø315 mm PN16",
+   "unit": "m",
+   "group": "pipes",
+   "diameter_mm": 315,
+   "pn_bar": 16,
+   "thickness_mm": 28.6
+  },
   "start_connector.tape.16mm": {
    "ref": "IE8535000N00T",
    "label": "Start connector – offtake with rubber PE pipe / tape · Tape 16",
    "unit": "piece",
    "group": "fittings"
+  },
+  "start_connector.adaptor.dripline.16mm": {
+   "ref": "IE73260M0V16C",
+   "label": "Start connector – 16 x ¾”",
+   "unit": "piece",
+   "group": "fittings"
+  },
+  "start_connector.adaptor.pe.16mm": {
+   "ref": "IE81120M0N16C",
+   "label": "Start connector – male adaptor · 16 x ¾”",
+   "unit": "piece",
+   "group": "fittings"
+  },
+  "start_connector.adaptor.pe.20mm": {
+   "ref": "IE81120M0N20C",
+   "label": "Start connector – male adaptor · 20 x ¾”",
+   "unit": "piece",
+   "group": "fittings"
+  },
+  "emitter.online_kit": {
+   "ref": "IMKG1IP202040",
+   "label": "Online dripper – Drippers max. flow rate: 7,8 lph",
+   "unit": "piece",
+   "group": "emitters"
   },
   "start_connector.dripline.16mm": {
    "ref": "IE7336000V160",
@@ -3817,6 +4009,76 @@
    "group": "valves",
    "size_in": 4
   },
+  "valve.hydraulic.pr.1.5in": {
+   "ref": "INAVP063M00G00150",
+   "label": "Pressure-reducing hydraulic valve – RAP63M · 1”½",
+   "unit": "piece",
+   "group": "valves",
+   "size_in": 1.5
+  },
+  "valve.hydraulic.pr.2in": {
+   "ref": "INAVP063M00G00200",
+   "label": "Pressure-reducing hydraulic valve – RAP63M · 2”",
+   "unit": "piece",
+   "group": "valves",
+   "size_in": 2
+  },
+  "valve.hydraulic.pr.3in": {
+   "ref": "INAVP063M00G00300",
+   "label": "Pressure-reducing hydraulic valve – RAP63M · 3”",
+   "unit": "piece",
+   "group": "valves",
+   "size_in": 3
+  },
+  "valve.hydraulic.pr.4in": {
+   "ref": "INAVP063M00G00400",
+   "label": "Pressure-reducing hydraulic valve – RAP63M · 4”",
+   "unit": "piece",
+   "group": "valves",
+   "size_in": 4
+  },
+  "valve.hydraulic.pr_latch.2in": {
+   "ref": "INAVP06331LG00200",
+   "label": "Pressure-reducing hydraulic valve, latch solenoid – RAP63-31ML · 2”",
+   "unit": "piece",
+   "group": "valves",
+   "size_in": 2
+  },
+  "valve.hydraulic.pr_latch.3in": {
+   "ref": "INAVP06331LG00300",
+   "label": "Pressure-reducing hydraulic valve, latch solenoid – RAP63-31ML · 3”",
+   "unit": "piece",
+   "group": "valves",
+   "size_in": 3
+  },
+  "valve.hydraulic.pr_latch.4in": {
+   "ref": "INAVP06331LG00400",
+   "label": "Pressure-reducing hydraulic valve, latch solenoid – RAP63-31ML · 4”",
+   "unit": "piece",
+   "group": "valves",
+   "size_in": 4
+  },
+  "valve.hydraulic.pr_solenoid.2in": {
+   "ref": "INAVP06331VG00200",
+   "label": "Pressure-reducing hydraulic valve, 24 V AC solenoid – RAP63-31MV · 2”",
+   "unit": "piece",
+   "group": "valves",
+   "size_in": 2
+  },
+  "valve.hydraulic.pr_solenoid.3in": {
+   "ref": "INAVP06331VG00300",
+   "label": "Pressure-reducing hydraulic valve, 24 V AC solenoid – RAP63-31MV · 3”",
+   "unit": "piece",
+   "group": "valves",
+   "size_in": 3
+  },
+  "valve.hydraulic.pr_solenoid.4in": {
+   "ref": "INAVP06331VG00400",
+   "label": "Pressure-reducing hydraulic valve, 24 V AC solenoid – RAP63-31MV · 4”",
+   "unit": "piece",
+   "group": "valves",
+   "size_in": 4
+  },
   "valve.hydraulic.latch.2in": {
    "ref": "INAVP31LM00000200",
    "label": "Hydraulic valve, latch solenoid – RAP31ML · 2”",
@@ -3966,6 +4228,62 @@
    "group": "automation",
    "zones": 24,
    "solenoid": "24vac"
+  },
+  "automation.radio_controller": {
+   "ref": "ICCEBAC2216",
+   "label": "Radio irrigation controller – CEB · 16 OUTPUTS - 24VAC",
+   "unit": "piece",
+   "group": "automation"
+  },
+  "automation.radio_rtu4": {
+   "ref": "ICRR510020144",
+   "label": "Radio remote unit – CER · RTU 4st Alkaline",
+   "unit": "piece",
+   "group": "automation",
+   "stations": 4
+  },
+  "automation.radio_rtu2": {
+   "ref": "ICRR510020142",
+   "label": "Radio remote unit – CER · RTU 2st Alkaline",
+   "unit": "piece",
+   "group": "automation",
+   "stations": 2
+  },
+  "automation.radio_lightning": {
+   "ref": "INM510096003",
+   "label": "Radio accessory – CER · Lightening protection (Gas)",
+   "unit": "piece",
+   "group": "automation"
+  },
+  "automation.radio_usb": {
+   "ref": "IJCC510008202",
+   "label": "Radio accessory – CER · USB cable for transmitter programming",
+   "unit": "piece",
+   "group": "automation"
+  },
+  "automation.radio_coax": {
+   "ref": "IJCC510090002",
+   "label": "Radio accessory – CER · Coaxial cable lightning protection",
+   "unit": "piece",
+   "group": "automation"
+  },
+  "sprinkler.riser_saddle.32mm": {
+   "ref": "IS10620F0N32B",
+   "label": "Sprinkler riser saddle – double clamp saddle with reinforcing ring · 32 x ½” x ½”",
+   "unit": "piece",
+   "group": "laterals"
+  },
+  "sprinkler.riser_adaptor": {
+   "ref": "INPFAM320B00",
+   "label": "Sprinkler riser adaptor – AM3 · 20 x 25 x ½”",
+   "unit": "piece",
+   "group": "laterals"
+  },
+  "sprinkler.riser_male": {
+   "ref": "INPFMA320B00",
+   "label": "Sprinkler riser adaptor – MA3 · 20 x ½”",
+   "unit": "piece",
+   "group": "laterals"
   }
  }
 }
